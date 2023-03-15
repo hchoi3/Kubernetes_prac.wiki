@@ -1,5 +1,6 @@
 Welcome to the Kubernetes_prac wiki!
 
+Documentation for EKS & Fargate
 eksctl create cluster —name my-cluster —region us-east-1 —fargate
 Command used to create an eke with fargate on AWS cloud shell or any cli if connected to was acc 
 NOT USED
