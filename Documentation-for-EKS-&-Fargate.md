@@ -10,6 +10,7 @@ In ui created eka cluster then go to compute settings to add a fargate profile a
 
 Create custom vpc with public and private subnets
 Created security group 
-
+```python
 aws eks --region us-east-1 update-kubeconfig --name FG-cluster
+```
 Use this command to connect cloud shell to eks
