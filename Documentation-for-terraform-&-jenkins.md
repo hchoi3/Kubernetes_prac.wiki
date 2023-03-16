@@ -3,7 +3,6 @@ Terraform set up:
 Jenkins setup:
 Install git, terraform,& Cloudbee aws credential plugins
 Set up worker node with terraform and git installed 
-Jenkins and the worker node were both hosted on centOS 7 with vagrant
 This can be done with any linux OS 
 Ensure to have java 11 downloaded and any tools used in worker node as well 
 Build Configurations:
