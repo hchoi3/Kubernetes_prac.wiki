@@ -82,5 +82,5 @@ Scripting for bootstrapping a virtual machine to reconfigure the image to connec
 Scripting for system start up scripts for our applications. 
 
 Custom AMI:
-Instead of using ec2 user data in terraform I created a custom AMI that has jenkins & java pre-installed 
+Instead of using ec2 user data in terraform I created a custom AMI that has jenkins & java pre-installed make sure to make it public as it defaults to being private
 
